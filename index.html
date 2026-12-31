@@ -107,7 +107,9 @@ const bs=[...document.querySelectorAll('.dl')],ds=document.getElementById('ds'),
 const hex=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('');
 const label=(t,p)=>bs.forEach(b=>{b.textContent=t;b.classList.toggle('go1',p!=null);b.style.setProperty('--p',(p||0)+'%')});
 const direct=t=>{ds.innerHTML=t+' <a href="'+bs[0].href+'">الرابط المباشر</a>'};
-async function piece(h,n,tick){for(let k=0;;k++){let got=0;try{const c=new AbortController();let t=setTimeout(()=>c.abort(),25000);const r=await fetch('apk/'+h.slice(0,16)+'.bin'+(k?'?r='+k:''),{signal:c.signal,cache:k?'reload':'default'});if(!r.ok)throw 0;
+/* Six at a time from two addresses of the same files: one address alone shares a single slow line. A failed try moves to the other address. */
+const RAW='https://raw.githubusercontent.com/abusamir-app/7sanabil/main/apk/';
+async function piece(h,n,tick,w){for(let k=0;;k++){let got=0;try{const c=new AbortController();let t=setTimeout(()=>c.abort(),25000);const r=await fetch(((w<3)==(k%2==0)?'apk/':RAW)+h.slice(0,16)+'.bin'+(k?'?r='+k:''),{signal:c.signal,credentials:w==1&&k%2==0?'include':'omit',cache:k?'reload':'default'});if(!r.ok)throw 0;
   const q=r.body.getReader(),a=[];for(;;){const{done,value}=await q.read();if(done)break;a.push(value);got+=value.length;tick(value.length);clearTimeout(t);t=setTimeout(()=>c.abort(),25000)}clearTimeout(t);
   const b=new Blob(a);if(b.size!=n||await hex(await b.arrayBuffer())!=h)throw 0;return b}
  catch(e){tick(-got);if(k>=40)throw e;if(k>1)ds.textContent='الإنترنت ضعيف، وسنكمل من حيث توقفنا.';await wait(Math.min(8000,700*(k+1)))}}}
@@ -116,7 +118,7 @@ async function load(e){if(!window.crypto||!crypto.subtle||!window.ReadableStream
  try{try{lock=await navigator.wakeLock.request('screen')}catch(x){}
   label('جارٍ التحميل',0);ds.textContent='اترك هذه الصفحة مفتوحة حتى يكتمل التحميل.';let L;for(let k=0;!L;k++)try{const r=await fetch('apk/list.json',{cache:'no-store'});if(!r.ok)throw 0;L=await r.json()}catch(x){if(k>5)throw x;await wait(1500)}
   let n=0;const tick=d=>{n+=d;const p=Math.max(0,Math.min(99,Math.floor(n/L.size*100)));label('جارٍ التحميل '+ar(p)+'٪',p)},out=[];let i=0;
-  await Promise.all([0,1].map(async()=>{while(i<L.parts.length){const j=i++;out[j]=await piece(L.parts[j][0],L.parts[j][1],tick)}}));
+  await Promise.all([0,1,2,3,4,5].map(async w=>{while(i<L.parts.length){const j=i++;out[j]=await piece(L.parts[j][0],L.parts[j][1],tick,w)}}));
   const f=new Blob(out,{type:'application/vnd.android.package-archive'});if(f.size!=L.size)throw 0;url=URL.createObjectURL(f);label('حفظ الملف وتثبيته');direct('اكتمل التحميل، والملف سليم. افتح Intabih.apk من التنزيلات. إن لم تجده فاضغط الزر مرة أخرى، أو استعمل');give()}
  catch(x){label('حاول مرة أخرى');direct('لم يكتمل التحميل. تأكد من الإنترنت، أو استعمل')}busy=0;if(lock)lock.release().catch(()=>{})}
 bs.forEach(b=>b.addEventListener('click',load));
