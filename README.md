@@ -2,4 +2,4 @@
 
 تطبيق إسلامي مجاني للأندرويد.
 
-الموقع والتحميل: https://de4a203-collab.github.io/intabih/
+الموقع والتحميل: https://abusamir-app.github.io/7sanabil/
