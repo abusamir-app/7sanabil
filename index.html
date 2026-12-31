@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>انتبه لحسناتك</title>
+<title>سبع سنابل: انتبه لحسناتك</title>
 <meta name="description" content="تطبيق إسلامي مجاني للأندرويد: مصحف، ومواقيت، وأذكار، ودروس ومواقف من الحياة.">
-<meta property="og:title" content="انتبه لحسناتك">
-<meta property="og:description" content="تطبيق إسلامي مجاني للأندرويد. حمّله وشاركه.">
+<meta property="og:title" content="سبع سنابل">
+<meta property="og:description" content="انتبه لحسناتك. تطبيق إسلامي مجاني للأندرويد. حمّله وشاركه.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:url" content="https://de4a203-collab.github.io/intabih/">
-<meta property="og:image" content="https://de4a203-collab.github.io/intabih/card.jpg">
+<meta property="og:image" content="https://de4a203-collab.github.io/intabih/card16.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,7 +35,7 @@ header{background:radial-gradient(circle at 50% 22%,#2E74B5,#143252 38%,#081729 
 @media(prefers-reduced-motion:reduce){.k{transition:none}}
 @media(min-width:900px){header .w{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding-block:20px 30px}.f{height:520px;margin:0}.f img:nth-child(2){width:250px;margin:0 -44px}.f img:nth-child(1),.f img:nth-child(3){width:215px}}
 h1{font-size:clamp(2.3rem,8vw,3.6rem);margin-top:6px}
-header p{max-width:30em;margin:8px auto 24px}
+header p{max-width:30em;margin:8px auto 24px}header .t2{font:400 1.7rem/1.3 Manal,Majalla;color:#FFE599;margin:0 auto 4px}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:8px 34px;border-radius:18px;background:#FFD966;color:#081729;font-weight:700;font-size:1.55rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .b.o{background:none;color:#FFE599;border:2px solid #FFD96680;font-size:1.3rem;min-height:54px}
 .b:focus-visible{outline:3px solid #fff;outline-offset:3px}
@@ -59,11 +59,12 @@ footer{text-align:center;padding:30px 0 110px;border-top:1px solid #1E4468}
 <header><div class="w">
 <div>
 <img class="ears" src="ears.webp" alt="سبع سنابل ذهبية">
-<h1>انتبه لحسناتك</h1>
+<h1>سبع سنابل</h1>
+<p class="t2">انتبه لحسناتك</p>
 <p>تعلّم دينك من مواقف حياتك. مصحف، ومواقيت، وأذكار، ودروس قصيرة، وأغلبه يعمل من غير إنترنت.</p>
 <a class="b dl" href="https://github.com/de4a203-collab/intabih/releases/latest/download/Intabih.apk">حمّل التطبيق</a>
 <p id="ds" role="status"></p>
-<small>للأندرويد ٨ وما بعده. الحجم ١٣٥ ميجا.</small>
+<small>للأندرويد ٨ وما بعده. الحجم ١٣٦ ميجا.</small>
 <ul class="n"><li>مجاني</li><li>من غير إعلانات</li><li>من غير تسجيل</li></ul>
 </div>
 <div class="f"><img src="s2.jpg" width="585" height="1200" alt="صفحة من المصحف"><img src="s1.jpg" width="585" height="1200" alt="الشاشة الرئيسية: سبع سنابل"><img src="s3.jpg" width="585" height="1200" alt="سجود السهو: ماذا أفعل؟"></div>
@@ -108,7 +109,7 @@ async function load(e){if(!window.crypto||!crypto.subtle||!window.ReadableStream
   const f=new Blob(out,{type:'application/vnd.android.package-archive'});if(f.size!=L.size)throw 0;url=URL.createObjectURL(f);label('حفظ الملف وتثبيته');direct('اكتمل التحميل، والملف سليم. افتح Intabih.apk من التنزيلات. إن لم تجده فاضغط الزر مرة أخرى، أو استعمل');give()}
  catch(x){label('حاول مرة أخرى');direct('لم يكتمل التحميل. تأكد من الإنترنت، أو استعمل')}busy=0;if(lock)lock.release().catch(()=>{})}
 bs.forEach(b=>b.addEventListener('click',load));
-document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)return await navigator.share({title:'انتبه لحسناتك',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق انتبه لحسناتك، مجاني للأندرويد:\n'+u))};
+document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)return await navigator.share({title:'سبع سنابل',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق سبع سنابل، مجاني للأندرويد:\n'+u))};
 </script>
 </body>
 </html>
