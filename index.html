@@ -2,18 +2,22 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>سبع سنابل: انتبه لحسناتك</title>
-<meta name="description" content="تطبيق إسلامي مجاني للأندرويد: مصحف، ومواقيت، وأذكار، ودروس ومواقف من الحياة.">
 <meta property="og:title" content="سبع سنابل">
 <meta property="og:description" content="انتبه لحسناتك. تطبيق إسلامي مجاني للأندرويد. حمّله وشاركه.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
-<meta property="og:url" content="https://de4a203-collab.github.io/intabih/">
 <meta property="og:image" content="https://de4a203-collab.github.io/intabih/card16.jpg">
+<meta property="og:image:secure_url" content="https://de4a203-collab.github.io/intabih/card16.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="تطبيق سبع سنابل">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="سبع سنابل">
+<meta name="twitter:image" content="https://de4a203-collab.github.io/intabih/card16.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سبع سنابل: انتبه لحسناتك</title>
+<meta name="description" content="تطبيق إسلامي مجاني للأندرويد: مصحف، ومواقيت، وأذكار، ودروس ومواقف من الحياة.">
 <meta name="theme-color" content="#081729">
 <link rel="icon" href="icon.png">
 <style>
@@ -52,6 +56,8 @@ ol li:before{content:counter(n,arabic-indic);flex:none;width:44px;height:44px;bo
 .d span{line-height:1.4}
 .b.go1{background:linear-gradient(to left,#FFD966 var(--p,0%),#BF8F00 var(--p,0%));font-variant-numeric:tabular-nums}
 #ds{min-height:1.6em;margin:8px auto 0;color:#FFE599}#ds a{color:inherit}
+.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;padding-top:0}.ab h2{grid-column:1/-1;margin-bottom:6px}.ab div{background:#0F2A47;border-radius:18px;padding:18px 20px}
+h3{font:400 1.35rem/1.35 Manal,Majalla;color:#FFE599;margin-bottom:8px}.ab p+p{margin-top:8px}.ab a{display:inline-block;padding:8px 0;color:#FFD966;font-weight:700;font-size:1.5rem}
 footer{text-align:center;padding:30px 0 110px;border-top:1px solid #1E4468}
 </style>
 </head>
@@ -85,6 +91,11 @@ footer{text-align:center;padding:30px 0 110px;border-top:1px solid #1E4468}
 <div><img src="video.webp" alt=""><span><b>الفيديوهات</b>مقاطع قصيرة لمشايخ وقنوات دعوية، والجديد يأتي وحده.</span></div>
 <div><img src="sibaq.webp" alt=""><span><b>السباق</b>سباق الخير والألعاب مع الأهل والأصحاب.</span></div>
 </div></section>
+<section class="ab"><h2>عن التطبيق</h2>
+<div><h3>إعداد وتطوير</h3><p><b>مصطفى (أبو سمير)</b></p><p>عمل دعوي وتعليمي مجاني بالكامل، أُعد لوجه الله تعالى.</p></div>
+<div><h3>دعوة بظهر الغيب</h3><p>لا نسألكم عليه أجرًا إلا دعوة صادقة في ظهر الغيب: أن يتقبل الله هذا العمل، ويغفر لصاحبه ولوالديه وللمسلمين أجمعين.</p></div>
+<div><h3>للتواصل والاقتراحات</h3><p>الرقم السعودي<br><a href="https://wa.me/966504265350" target="_blank" rel="noopener"><bdi dir="ltr">+966 50 426 5350</bdi></a></p><p>الرقم المصري<br><a href="https://wa.me/201095357227" target="_blank" rel="noopener"><bdi dir="ltr">+20 109 535 7227</bdi></a></p></div>
+</section>
 </main>
 <footer><div class="w"><p>الدال على الخير كفاعله.</p><br><button class="b o" id="sh">أرسل الرابط لمن تحب</button><small>التطبيق للتعليم، وليس للفتوى.</small></div></footer>
 <div class="k"><a class="b dl" href="https://github.com/de4a203-collab/intabih/releases/latest/download/Intabih.apk">حمّل التطبيق</a></div>
@@ -109,7 +120,7 @@ async function load(e){if(!window.crypto||!crypto.subtle||!window.ReadableStream
   const f=new Blob(out,{type:'application/vnd.android.package-archive'});if(f.size!=L.size)throw 0;url=URL.createObjectURL(f);label('حفظ الملف وتثبيته');direct('اكتمل التحميل، والملف سليم. افتح Intabih.apk من التنزيلات. إن لم تجده فاضغط الزر مرة أخرى، أو استعمل');give()}
  catch(x){label('حاول مرة أخرى');direct('لم يكتمل التحميل. تأكد من الإنترنت، أو استعمل')}busy=0;if(lock)lock.release().catch(()=>{})}
 bs.forEach(b=>b.addEventListener('click',load));
-document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)return await navigator.share({title:'سبع سنابل',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق سبع سنابل، مجاني للأندرويد:\n'+u))};
+document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname+'?v=16';try{if(navigator.share)return await navigator.share({title:'سبع سنابل',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق سبع سنابل، مجاني للأندرويد:\n'+u))};
 </script>
 </body>
 </html>
