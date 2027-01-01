@@ -58,6 +58,9 @@ ol li:before{content:counter(n,arabic-indic);flex:none;width:44px;height:44px;bo
 #ds{min-height:1.6em;margin:8px auto 0;color:#FFE599}#ds a{color:inherit}
 .ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;padding-top:0}.ab h2{grid-column:1/-1;margin-bottom:6px}.ab div{background:#0F2A47;border-radius:18px;padding:18px 20px}
 h3{font:400 1.35rem/1.35 Manal,Majalla;color:#FFE599;margin-bottom:8px}.ab p+p{margin-top:8px}.ab a{display:inline-block;padding:8px 0;color:#FFD966;font-weight:700;font-size:1.5rem}
+.gs{overflow:hidden}.g{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px calc(50% - 130px) 10px;scrollbar-width:none}.g::-webkit-scrollbar{display:none}.g:focus-visible{outline:2px solid #FFD966}
+.g figure{flex:0 0 260px;scroll-snap-align:center;text-align:center}.g img{width:100%;height:auto;display:block;border-radius:26px;border:3px solid #BF8F00}.g figcaption{padding:12px 4px 0;line-height:1.4}.g figcaption b{display:block;color:#FFE599;font:400 1.4rem/1.4 Manal,Majalla}
+.gd{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:10px}.gd button{width:52px;height:52px;border-radius:50%;border:2px solid #FFD96680;background:none;color:#FFD966;font:700 2rem/1 sans-serif;cursor:pointer}#gn{min-width:4.5em;text-align:center}
 footer{text-align:center;padding:30px 0 110px;border-top:1px solid #1E4468}
 </style>
 </head>
@@ -70,22 +73,25 @@ footer{text-align:center;padding:30px 0 110px;border-top:1px solid #1E4468}
 <p>تعلّم دينك من مواقف حياتك. مصحف، ومواقيت، وأذكار، ودروس قصيرة، وأغلبه يعمل من غير إنترنت.</p>
 <a class="b dl" href="https://github.com/abusamir-app/7sanabil/releases/latest/download/Intabih.apk">حمّل التطبيق</a>
 <p id="ds" role="status"></p>
-<small>للأندرويد ٨ وما بعده. الحجم ١٣٦ ميجا.</small>
+<small>للأندرويد ٨ وما بعده. الحجم ١٢١ ميجا.</small>
 <ul class="n"><li>مجاني</li><li>من غير إعلانات</li><li>من غير تسجيل</li></ul>
 </div>
 <div class="f"><img src="s2.jpg" width="585" height="1200" alt="صفحة من المصحف"><img src="s1.jpg" width="585" height="1200" alt="الشاشة الرئيسية: سبع سنابل"><img src="s3.jpg" width="585" height="1200" alt="سجود السهو: ماذا أفعل؟"></div>
 </div></header>
 <main class="w">
 <section><h2>كيف أثبته؟</h2><ol>
-<li><span>اضغط «حمّل التطبيق»، واترك هذه الصفحة مفتوحة حتى يكتمل التحميل.</span></li>
+<li><span>اضغط «حمّل التطبيق»، واترك هذه الصفحة مفتوحة حتى يكتمل التحميل. وإن انقطع، فافتحها مرة أخرى ويكمل من حيث توقف.</span></li>
+<li><span>إن قال المتصفح «قد يكون هذا الملف ضارًا»، فاضغط «التنزيل على أي حال». يقولها عن كل تطبيق من خارج المتجر.</span></li>
 <li><span>افتح الملف. إن سألك الجوال عن التثبيت من هذا المصدر، فاضغط «الإعدادات» واسمح به، ثم ارجع.</span></li>
 <li><span>اضغط «تثبيت». إن ظهر تنبيه من الجوال لأن التطبيق ليس من المتجر، فاختر «التفاصيل» ثم «التثبيت على أي حال».</span></li>
 <li><span>إن قال الجوال «الحزمة غير صالحة»، فاحذف الملف وحمّله من هذه الصفحة مرة أخرى.</span></li>
 </ol></section>
+<section class="gs"><h2>شاهد التطبيق من الداخل</h2><div class="g" id="g" tabindex="0" aria-label="صور من التطبيق"><figure><img src="s1.jpg" width="585" height="1200" loading="lazy" alt="الشاشة الرئيسية"><figcaption><b>الشاشة الرئيسية</b>كل باب من أبواب الخير في سنبلة.</figcaption></figure><figure><img src="s2.jpg" width="585" height="1200" loading="lazy" alt="المصحف"><figcaption><b>المصحف</b>المصحف كاملًا، مع التفسير والاستماع والتسميع بصوتك.</figcaption></figure><figure><img src="g1.jpg" width="585" height="1200" loading="lazy" alt="الصلاة على النبي ﷺ"><figcaption><b>الصلاة على النبي ﷺ</b>بصوت الشيخ سمير مصطفى، تذكّرك طوال اليوم.</figcaption></figure><figure><img src="g2.jpg" width="585" height="1200" loading="lazy" alt="مواقيت الصلاة"><figcaption><b>مواقيت الصلاة</b>الأذان والإقامة والقبلة لمدينتك.</figcaption></figure><figure><img src="g3.jpg" width="585" height="1200" loading="lazy" alt="الأذكار"><figcaption><b>الأذكار</b>بالعداد والمعنى والمصدر، أو استمع إليها بصوت شيخ.</figcaption></figure><figure><img src="g4.jpg" width="585" height="1200" loading="lazy" alt="المواقف"><figcaption><b>المواقف</b>موقف من الحياة: تختار، ثم تعرف الحكم والدليل.</figcaption></figure><figure><img src="s3.jpg" width="585" height="1200" loading="lazy" alt="سجود السهو"><figcaption><b>سجود السهو</b>نسيت أو شككت؟ اختر حالتك.</figcaption></figure><figure><img src="g5.jpg" width="585" height="1200" loading="lazy" alt="الباحث الشرعي"><figcaption><b>الباحث الشرعي</b>اسأل، والجواب من داخل التطبيق بمصدره.</figcaption></figure><figure><img src="g6.jpg" width="585" height="1200" loading="lazy" alt="سباق الخير"><figcaption><b>سباق الخير</b>مع أهلك وأصحابك.</figcaption></figure></div><div class="gd"><button id="g0" aria-label="الصورة السابقة">‹</button><span id="gn"></span><button id="g1" aria-label="الصورة التالية">›</button></div></section>
 <section><h2>ماذا في التطبيق؟</h2><div class="d">
 <div><img src="mushaf.webp" alt=""><span><b>المصحف</b>المصحف كاملا، والتفسير، والاستماع، والتسميع بالصوت.</span></div>
 <div><img src="mihrab.webp" alt=""><span><b>الصلاة</b>المواقيت والأذان والقبلة، وسجود السهو، وصلاة المسافر.</span></div>
-<div><img src="adhkar.webp" alt=""><span><b>الأذكار</b>أذكار اليوم بالعداد، ومعناها ومصدرها، والرقية الشرعية.</span></div>
+<div><img src="adhkar.webp" alt=""><span><b>الأذكار</b>أذكار اليوم بالعداد ومصدرها، وبصوت أكثر من شيخ، والرقية الشرعية.</span></div>
+<div><img src="ears.webp" alt=""><span><b>الصلاة على النبي ﷺ</b>تذكير طوال اليوم بصوت الشيخ سمير مصطفى.</span></div>
 <div><img src="mizan.webp" alt=""><span><b>المواقف</b>٦٣ موقفا من الحياة: تختار، ثم تعرف الحكم والدليل.</span></div>
 <div><img src="ilm.webp" alt=""><span><b>العلم</b>دروس قصيرة، والعمرة، وأحكام الجنازة، وركن الصغار.</span></div>
 <div><img src="video.webp" alt=""><span><b>الفيديوهات</b>مقاطع قصيرة لمشايخ وقنوات دعوية، والجديد يأتي وحده.</span></div>
@@ -107,22 +113,44 @@ const bs=[...document.querySelectorAll('.dl')],ds=document.getElementById('ds'),
 const hex=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('');
 const label=(t,p)=>bs.forEach(b=>{b.textContent=t;b.classList.toggle('go1',p!=null);b.style.setProperty('--p',(p||0)+'%')});
 const direct=t=>{ds.innerHTML=t+' <a href="'+bs[0].href+'">الرابط المباشر</a>'};
-/* Six at a time from two addresses of the same files: one address alone shares a single slow line. A failed try moves to the other address. */
+/* Six at a time from two addresses of the same files: one address alone shares a single slow line. A failed try moves to the other address.
+   What already arrived of a piece is kept and only the rest is asked for, and a finished piece is stored: closing the page or losing the net loses nothing.
+   On a weak line fewer pieces are open together, so each one moves. */
 const RAW='https://raw.githubusercontent.com/abusamir-app/7sanabil/main/apk/';
-async function piece(h,n,tick,w){for(let k=0;;k++){let got=0;try{const c=new AbortController();let t=setTimeout(()=>c.abort(),25000);const r=await fetch(((w<3)==(k%2==0)?'apk/':RAW)+h.slice(0,16)+'.bin'+(k?'?r='+k:''),{signal:c.signal,credentials:w==1&&k%2==0?'include':'omit',cache:k?'reload':'default'});if(!r.ok)throw 0;
-  const q=r.body.getReader(),a=[];for(;;){const{done,value}=await q.read();if(done)break;a.push(value);got+=value.length;tick(value.length);clearTimeout(t);t=setTimeout(()=>c.abort(),25000)}clearTimeout(t);
-  const b=new Blob(a);if(b.size!=n||await hex(await b.arrayBuffer())!=h)throw 0;return b}
- catch(e){tick(-got);if(k>=40)throw e;if(k>1)ds.textContent='الإنترنت ضعيف، وسنكمل من حيث توقفنا.';await wait(Math.min(8000,700*(k+1)))}}}
+let weak=0,box=null;const key=h=>'apk/'+h.slice(0,16)+'.bin',sum=a=>a.reduce((n,b)=>n+b.length,0);
+const kept=async(h,n)=>{try{const r=box&&await box.match(key(h));if(!r)return null;const b=await r.blob();if(b.size==n&&await hex(await b.arrayBuffer())==h)return b;await box.delete(key(h))}catch(e){}return null};
+async function piece(h,n,tick,w){const old=await kept(h,n);if(old){tick(n);return old}let a=[],idle=0;for(let k=0;;k++){const had=sum(a);try{const c=new AbortController();let t=setTimeout(()=>c.abort(),20000);
+  const u=had||(w<3)==(k%2==0)?key(h):RAW+h.slice(0,16)+'.bin';
+  const r=await fetch(u+(k?'?r='+k:''),{signal:c.signal,credentials:w==1&&u==key(h)?'include':'omit',cache:k?'no-store':'default',headers:had?{Range:'bytes='+had+'-'}:{}});if(!r.ok)throw 0;
+  if(had&&r.status!=206){tick(-had);a=[]}
+  const q=r.body.getReader();for(;;){const{done,value}=await q.read();if(done)break;a.push(value);tick(value.length);clearTimeout(t);t=setTimeout(()=>c.abort(),20000)}clearTimeout(t);
+  const b=new Blob(a);if(b.size<n)throw 0;if(b.size!=n||await hex(await b.arrayBuffer())!=h){tick(-b.size);a=[];throw 0}
+  a=null;try{if(box){await box.put(key(h),new Response(b));const s=await(await box.match(key(h))).blob();if(s.size==n)return s}}catch(e){}return b}
+ catch(e){idle=sum(a)>had?0:idle+1;weak++;if(idle>=40)throw e;if(weak>2)ds.textContent='الإنترنت ضعيف، وسنكمل من حيث توقفنا.';if(!navigator.onLine)await new Promise(r=>{addEventListener('online',r,{once:true});setTimeout(r,15000)});await wait(Math.min(8000,600*(idle+1)))}}}
 const give=()=>{const a=document.createElement('a');a.href=url;a.download='Intabih.apk';document.body.append(a);a.click();a.remove()};
-async function load(e){if(!window.crypto||!crypto.subtle||!window.ReadableStream)return;e.preventDefault();if(url)return give();if(busy)return;busy=1;let lock;
+async function load(e){if(!window.crypto||!crypto.subtle||!window.ReadableStream)return;if(e)e.preventDefault();if(url)return give();if(busy)return;busy=1;let lock;
  try{try{lock=await navigator.wakeLock.request('screen')}catch(x){}
   label('جارٍ التحميل',0);ds.textContent='اترك هذه الصفحة مفتوحة حتى يكتمل التحميل.';let L;for(let k=0;!L;k++)try{const r=await fetch('apk/list.json',{cache:'no-store'});if(!r.ok)throw 0;L=await r.json()}catch(x){if(k>5)throw x;await wait(1500)}
-  let n=0;const tick=d=>{n+=d;const p=Math.max(0,Math.min(99,Math.floor(n/L.size*100)));label('جارٍ التحميل '+ar(p)+'٪',p)},out=[];let i=0;
-  await Promise.all([0,1,2,3,4,5].map(async w=>{while(i<L.parts.length){const j=i++;out[j]=await piece(L.parts[j][0],L.parts[j][1],tick,w)}}));
-  const f=new Blob(out,{type:'application/vnd.android.package-archive'});if(f.size!=L.size)throw 0;url=URL.createObjectURL(f);label('حفظ الملف وتثبيته');direct('اكتمل التحميل، والملف سليم. افتح Intabih.apk من التنزيلات. إن لم تجده فاضغط الزر مرة أخرى، أو استعمل');give()}
+  try{box=await caches.open('apk');const ok=new Set(L.parts.map(p=>p[0].slice(0,16)));for(const q of await box.keys())if(!ok.has(q.url.split('/').pop().slice(0,16)))await box.delete(q)}catch(x){box=null}
+  try{localStorage.dl=Date.now()}catch(x){}let n=0;const tick=d=>{n+=d;const p=Math.max(0,Math.min(99,Math.floor(n/L.size*100)));label('جارٍ التحميل '+ar(p)+'٪',p)},out=[];let i=0;
+  await Promise.all([0,1,2,3,4,5].map(async w=>{while(i<L.parts.length){/* a weak line: two at a time are enough */if(w>1&&weak>3)return;const j=i++;out[j]=await piece(L.parts[j][0],L.parts[j][1],tick,w)}}));
+  const f=new Blob(out,{type:'application/vnd.android.package-archive'});if(f.size!=L.size)throw 0;url=URL.createObjectURL(f);try{delete localStorage.dl}catch(x){}setTimeout(()=>caches.delete('apk').catch(()=>{}),6e4);label('حفظ الملف وتثبيته');direct('اكتمل التحميل، والملف سليم. افتح Intabih.apk من التنزيلات. إن لم تجده فاضغط الزر مرة أخرى، أو استعمل');give()}
  catch(x){label('حاول مرة أخرى');direct('لم يكتمل التحميل. تأكد من الإنترنت، أو استعمل')}busy=0;if(lock)lock.release().catch(()=>{})}
 bs.forEach(b=>b.addEventListener('click',load));
-document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname+'?v=16';try{if(navigator.share)return await navigator.share({title:'سبع سنابل',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق سبع سنابل، مجاني للأندرويد:\n'+u))};
+/* inside Facebook, Instagram and the like a file cannot be saved: the page is opened in Chrome instead */
+const ua=navigator.userAgent,inapp=/; wv\)|FBAN|FBAV|FB_IAB|Instagram|Snapchat|musical_ly|BytedanceWebview|TikTok|Line\//i.test(ua),phone=/Android/i.test(ua);
+if(/iPhone|iPad/i.test(ua))ds.textContent='هذا التطبيق لجوالات الأندرويد فقط، ولا يعمل على الآيفون.';
+else if(inapp&&phone){const c='intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(bs[0].href)+';end';bs.forEach(b=>{b.removeEventListener('click',load);b.href=c;b.textContent='افتح في كروم للتحميل'});ds.textContent='هذه الصفحة مفتوحة داخل تطبيق آخر، ولا يكتمل التحميل منه. اضغط الزر لتفتحها في كروم.'}
+/* the page was closed or the phone closed it before the end: it goes on from there by itself */
+else try{const d=+localStorage.dl;if(d&&Date.now()-d<2*864e5){ds.textContent='نكمل التحميل من حيث توقف.';load()}else if(window.caches)caches.delete('apk').catch(()=>{})}catch(x){}
+/* the pictures turn by themselves until somebody touches them */
+{const g=document.getElementById('g'),f=[...g.children],gn=document.getElementById('gn');let c=0,on=false,t=0;
+const show=i=>{c=(i+f.length)%f.length;const a=f[c].getBoundingClientRect(),b=g.getBoundingClientRect();g.scrollBy({left:a.left+a.width/2-b.left-b.width/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});name()},name=()=>gn.textContent=ar(c+1)+' من '+ar(f.length);name();
+const hands=()=>{clearInterval(t);t=0};g.addEventListener('pointerdown',hands);g.addEventListener('wheel',hands,{passive:true});
+document.getElementById('g0').onclick=()=>{hands();show(c-1)};document.getElementById('g1').onclick=()=>{hands();show(c+1)};
+let s=0;g.addEventListener('scroll',()=>{clearTimeout(s);s=setTimeout(()=>{const m=g.getBoundingClientRect(),x=m.left+m.width/2;let d=1e9;f.forEach((e,i)=>{const r=e.getBoundingClientRect(),z=Math.abs(r.left+r.width/2-x);if(z<d){d=z;c=i}});name()},120)},{passive:true});
+t=setInterval(()=>{if(on&&!document.hidden)show(c+1)},3800);new IntersectionObserver(e=>on=e[0].isIntersecting,{threshold:.5}).observe(g)}
+document.getElementById('sh').onclick=async()=>{const u=location.origin+location.pathname+'?v=17';try{if(navigator.share)return await navigator.share({title:'سبع سنابل',text:'تطبيق إسلامي مجاني للأندرويد',url:u})}catch(e){return}open('https://wa.me/?text='+encodeURIComponent('تطبيق سبع سنابل، مجاني للأندرويد:\n'+u))};
 </script>
 </body>
 </html>
